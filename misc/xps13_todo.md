@@ -1,0 +1,12 @@
+- synaptic
+- chromium
+- timeshift
+- dejadup
+- kde + wobbly & co
+- typora
+- git
+- vscodium
+- spotify
+- virtualbox
+- pulse secure
+- audacity
