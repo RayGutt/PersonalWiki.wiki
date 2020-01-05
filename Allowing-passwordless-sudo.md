@@ -1,5 +1,5 @@
 ```bash
-sudo visudo
+$ sudo visudo
 
 # add line:
 matt ALL=(ALL) NOPASWD:ALL
