@@ -1,3 +1,4 @@
+```bash
 shasum --check <checkfile>
 
 # Check file content:
@@ -18,3 +19,4 @@ echo "<shasum> <filename>" | shasum --check
 # Ex:
 $ echo "f223790ae3e57893abdeb0e950ef8c6ddd44d0429255374d0a50e47b1d356028  kali-linux-2019.4-kde-amd64.iso" | shasum --check
 kali-linux-2019.4-kde-amd64.iso: OK
+```
