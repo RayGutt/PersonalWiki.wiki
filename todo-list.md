@@ -14,8 +14,6 @@
 
 - [ ] Visual Tom (need a DVD driver)
 
-- [ ] add connections to RDP
-
 - [x] KeePass (need mono)
 
   - [x] mono: 
@@ -31,7 +29,16 @@
     ```
 
 - [ ] Use a repo to store my personal scripts (git_synchro)
+
 - [ ] xfreerdp: le client fonctionne bien, ne reste plus qu'à reprendre l'ensemble de mes connexions.
+
+- [ ] messagerie (evolution)
+
+- [ ] calendar
+
+- [ ] Jabber
+
+- [ ] try to install informatica clients with wine ?
 
 ## Stuff to study
 
