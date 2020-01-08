@@ -31,3 +31,6 @@ The `apt` command was introduced in 2014 by Debian and was popularized after the
 
 
 Source: https://www.fosslinux.com/26044/guide-apt-vs-apt-get-commands-and-which-one-to-use.htm
+
+## what is aptitude ?
+
