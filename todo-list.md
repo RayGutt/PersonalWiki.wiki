@@ -45,6 +45,7 @@
 - [ ] GPG Keys
 - [ ] mono
 - [ ] Ansible
+  - [ ] how to use it to manage my elasticsearch vms
 - [ ] postgresql
 - [ ] java (once I'm OK with python...)
 - [ ] ESX (+ install ESXi, free version)

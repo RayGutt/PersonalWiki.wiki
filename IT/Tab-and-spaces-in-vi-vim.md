@@ -16,3 +16,10 @@ You can replace all the tabs with spaces in the entire file with
 ```vim
 :%retab
 ```
+
+To see special characters:
+
+```bash
+:set list
+```
+
