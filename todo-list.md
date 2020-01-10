@@ -8,11 +8,14 @@
 
   shortcut Ctrl+(
 
-- [ ] multiboot
+- [ ] multiboot usb stick
 
 ## Apec Linux Desktop
 
 - [ ] Visual Tom (need a DVD driver)
+
+  - [ ] CD image created but
+  - [ ] could not install VTOM
 
 - [x] KeePass (need mono)
 
