@@ -2,8 +2,8 @@
 $ sudo visudo
 
 # add line:
-matt ALL=(ALL) NOPASWD:ALL
+matt ALL=(ALL) NOPASSWD:ALL
 # or:
-%sudo ALL=(ALL) NOPASWD:ALL
+%sudo ALL=(ALL) NOPASSWD:ALL
 ```
 

@@ -10,3 +10,12 @@
 - virtualbox
 - pulse secure
 - audacity
+
+- [ ] try to install a live/persistent Kali Linux on a SD card
+  - [ ] find a sd card
+  - [ ] try to make it bootable and copy a live distro on it
+  - [ ] try to boot on it (see links about how to boot from an sd card)
+  - [ ] test persitence (see links about how to make a kali persistent)
+  - [ ] use it with the next kali (late January with non root user)
+- [ ] buy a wireless mouse
+- [ ] 
