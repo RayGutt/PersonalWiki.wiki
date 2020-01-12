@@ -8,11 +8,14 @@
 
   shortcut Ctrl+(
 
-- [ ] multiboot
+- [ ] multiboot usb stick
 
 ## Apec Linux Desktop
 
 - [ ] Visual Tom (need a DVD driver)
+
+  - [ ] CD image created but
+  - [ ] could not install VTOM
 
 - [x] KeePass (need mono)
 
@@ -45,6 +48,7 @@
 - [ ] GPG Keys
 - [ ] mono
 - [ ] Ansible
+  - [ ] how to use it to manage my elasticsearch vms
 - [ ] postgresql
 - [ ] java (once I'm OK with python...)
 - [ ] ESX (+ install ESXi, free version)
