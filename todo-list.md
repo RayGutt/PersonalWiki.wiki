@@ -12,10 +12,10 @@
 
 ## Apec Linux Desktop
 
-- [ ] Visual Tom (need a DVD driver)
+- [x] Visual Tom (need a DVD driver)
 
-  - [ ] CD image created but
-  - [ ] could not install VTOM
+  - [x] CD image created but
+  - [x] install VTOM
 
 - [x] KeePass (need mono)
 
@@ -35,11 +35,13 @@
 
 - [ ] xfreerdp: le client fonctionne bien, ne reste plus qu'à reprendre l'ensemble de mes connexions.
 
-- [ ] messagerie (evolution)
+- [ ] messagerie & calendrier
 
-- [ ] calendar
+  - [ ] ouais bon, ça va être OWA pour le moment
 
 - [ ] Jabber
+
+  - [ ] échec avec kopete (je parviens à me connecter mais ça crashe assez vite)
 
 - [ ] try to install informatica clients with wine ?
 
