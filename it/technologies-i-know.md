@@ -1,0 +1,34 @@
+- eon/nagios
+- luxid/cogito
+- alfresco
+- confluence
+- adobe campaign
+- jira
+- oracle
+- rman
+- mysql
+- veeam
+- esx
+- jahia
+- nginx
+- mulesofrt
+- activemq
+- salesforce
+- tomcat
+- solr
+- postman
+- git
+- svn
+- netscaler
+- solaris/sunos
+- varonis
+- elasticsearch
+- kibana
+- logstash
+- beats
+- RESTful API, json
+- python
+- bash
+- visualTOM
+- virtualbox
+- 

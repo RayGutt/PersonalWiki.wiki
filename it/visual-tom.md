@@ -15,10 +15,10 @@ Arret du moteur demande
 $ epresent TEST
 Aucun moteur ne tourne sur cet environnement
 
-vtom@svdvtom01:~$ estart TEST
+$ estart TEST
 Moteur lance sur l'environnement TEST.
 
-vtom@svdvtom01:~$ epresent TEST
+$ epresent TEST
 Un moteur tourne sur cet environnement
 
 $ eclear TEST # remise a 0 dans la base de l'ID d'un moteur - pas testé
