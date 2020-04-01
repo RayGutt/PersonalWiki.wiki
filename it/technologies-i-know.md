@@ -11,9 +11,10 @@
 - esx
 - jahia
 - nginx
-- mulesofrt
+- mulesoft
 - activemq
 - salesforce
+- informatica
 - tomcat
 - solr
 - postman
@@ -22,10 +23,7 @@
 - netscaler
 - solaris/sunos
 - varonis
-- elasticsearch
-- kibana
-- logstash
-- beats
+- elasticsearch, kibana, logstash, beats
 - RESTful API, json
 - python
 - bash

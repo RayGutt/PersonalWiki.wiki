@@ -67,6 +67,22 @@ for host in x{00..90..10}
 for host in x00 x10 x20 x30 x40 x50 x60 x70 x80 x90
 ```
 
+## la commande split
+
+Permet d'éclater un gros fichier en plein de petits fichiers
+
+```
+split -d -l 20 input_file suffix_
+
+# split input_file into files names suffix_01, suffix_02, etc of 20 lines each
+```
+
+
+
+
+
+
+
 
 
 ## Tilde expansion tricks
